@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+}
+
+#center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 195px;
+}
+
+h1{
+    text-align: center;
+    color: white;
+    margin-top: 30px;
+}
+
+#btn{
+    background-color: yellow;
+    margin-left: 50px;
+    width: 80px;
+    height: 36px;
+    font-weight:900;
+    border-radius: 30px;
+    
+}
+
+#text{
+    height: 35px;
+    width: 300px;
+}
+
+
+
+
+
+
